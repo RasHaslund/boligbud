@@ -1,0 +1,16 @@
+[project]
+name = "boligbud"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "xgboost>=3.4.1",
+]
